@@ -1,0 +1,1 @@
+Developed a responsive BMI Calculator app using Flutter, featuring gender selection toggle, height and weight input fields, and real-time BMI computation. The app includes animated UI elements, gradient backgrounds, and a result card that displays BMI value and health category. Focused on clean architecture, user-friendly design, and accurate logic implementation.
